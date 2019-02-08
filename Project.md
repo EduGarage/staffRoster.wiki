@@ -17,10 +17,10 @@
 * Sistem nöbet bilgileri için Personeli uyarır.
 
 ## 2. Sınıf/Nesne Tanımlanması
-Personel: Nesne (Extend Nöbet Planlayıcısı)
-Kurum: Nesne
-Nöbet: Nesne
-Nöbet istatistikleri: Nesne
+* Personel: Nesne (Extend Nöbet Planlayıcısı)
+* Kurum: Nesne
+* Nöbet: Nesne
+* Nöbet istatistikleri: Nesne
 
 ## 3. State'lerin Tanımlanması
 * Sisteme Kaydolma (Personel)
