@@ -27,7 +27,7 @@
 * Sisteme Giriş yapma (Personel)
 * Kurum Oluşturma (Nöbet Planlayıcısı)
 * Nöbet yerlerini sisteme girme (Nöbet Planlayıcısı)
-* Nöbet bilgilerini sisteme girme (Nöbet Planlayıcısı)
+* Nöbet dilimleri sisteme girme (Nöbet Planlayıcısı)
 * Personel bilgilerini girme (Nöbet Planlayıcısı)
 * Personellerin uygun olduğu zaman dilimlerini girme (Nöbet Planlayıcısı)
 * Nöbetlerin başlangıç ve bitiş tarihlerini belirleme (Nöbet Planlayıcısı)
