@@ -1,20 +1,6 @@
 ## 1. Problemin Tanımlanması
  
-* **Nöbet planlayıcısı** **kurum** _oluşturur_. 
-* **Nöbet planlayıcısı** **nöbet** _yerlerini sisteme girer_.
-* **Nöbet planlayıcısı** _nöbet dilimlerini girer_.
-* **Nöbet planlayıcısı** **personel** _bilgilerini girer_.
-* **Nöbet planlayıcısı** nöbet tutacak _personellerin uygun olduğu zaman dilimlerini girer_.
-* **Nöbet planlayıcısı** nöbet dağılımı için _başlangıç ve bitiş tarihlerini belirler_.
-* **Nöbet planlayıcısı** _nöbet dağılımı yapar_. (Dağıtım şeklini de belirler)
-
-* **Personel** sisteme _kaydolur_. 
-* **Personel** sisteme _giriş yapar_. 
-* **Personel** _nöbet bilgilerini görüntüler_. 
-* **Personel** _kurum nöbet dağılımını görüntüler_.
-* **Personel** **nöbet istatistiklerini** _görüntüler_.
-
-* Sistem nöbet bilgileri için Personeli uyarır.
+**Nöbet planlayıcısı**nın **kurum**u ve **personel**leri kaydedebileceği, kurum **personel**inin **nöbet tutacağı yerleri** belirleyebileceği, **nöbet dilimleri**ni belirleyebileceği, personelin **uygun zaman dilimleri**ni kaydedebileceği, personelin uygun zaman dilimleri ve nöbet yerlerine göre dağıtım yapabileceği, personelleri davet edebileceği; davet edilen personelin kaydolabileceği ve giriş yapabileceği, **nöbet bilgileri**ni ve **nöbet istatistikleri**ni görebileceği, sistemin personeli nöbet bilgilerine göre uyarabileceği, staff-roster uygulamasını tasarlamak.
 
 ## 2. Sınıf/Nesne Tanımlanması
 * Personel: Nesne (Extend Nöbet Planlayıcısı)
