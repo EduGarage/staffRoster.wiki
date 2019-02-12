@@ -1,12 +1,15 @@
 ## 1. Problemin Tanımlanması
  
-**Nöbet planlayıcısı**nın **kurum**u ve **personel**leri kaydedebileceği, kurum **personel**inin **nöbet tutacağı yerleri** belirleyebileceği, **nöbet dilimleri**ni belirleyebileceği, personelin **uygun zaman dilimleri**ni kaydedebileceği, personelin uygun zaman dilimleri ve nöbet yerlerine göre dağıtım yapabileceği, personelleri davet edebileceği; davet edilen personelin kaydolabileceği ve giriş yapabileceği, **nöbet bilgileri**ni ve **nöbet istatistikleri**ni görebileceği, sistemin personeli nöbet bilgilerine göre uyarabileceği, staff-roster uygulamasını tasarlamak.
+**Nöbet planlayıcısı**nın; **kurum**u ve **personel**leri kaydedebileceği, kurum personelinin **nöbet tut(ulacak)acağı yerleri** belirleyebileceği, **nöbet dilimleri**ni belirleyebileceği, personelin **uygun zaman dilimleri**ni kaydedebileceği, personelin uygun zaman dilimleri ve nöbet yerlerine göre dağıtım yapabileceği, personelleri davet edebileceği, davet edilen personelin; kaydolabileceği ve giriş yapabileceği, **nöbet bilgileri**ni ve **nöbet istatistikleri**ni görebileceği, sistemin personeli nöbet bilgilerine göre uyarabileceği, **staff-roster uygulaması**nı tasarlamak.
 
 ## 2. Sınıf/Nesne Tanımlanması
-* Personel: Nesne (Extend Nöbet Planlayıcısı)
-* Kurum: Nesne
-* Nöbet: Nesne
-* Nöbet istatistikleri: Nesne
+* **Nöbet Planlayıcısı:** nesne, üzerinde tanımlı fiil var [Kurumun nöbet görevini dağıtan yetkili personelidir. Örn: Okul Müdür Yardımcısı]
+* **Kurum:** nesne, üzerinde tanımlı fiil var [Nöbet görevlerinin çatısı altında gerçekleştiği yapıdır. Örn: ABC Ortaokulu]
+* **Personel:** nesne, üzerinde tanımlı fiil var [Kurumda görevli çalışanlardır. Örn: D. F. Öğretmen]
+* **Nöbet tutulacak yerler:** nesne, üzerinde tanımlı fiil var [Kurumda personelin nöbet tuttuğu birimlerdir. Örn: Ön Bahçe]
+* **Nöbet dilimleri:** nesne, üzerinde tanımlı fiil var [Kurum personelinin nöbet tuttuğu zaman periyotlarıdır. Örn: Sabah, Öğleden Sonra, Günlük]
+* **Uygun zaman dilimleri:** nesne değil, fiil personel üzerinden tanımlanmış [Personel sınıfının niteliği]
+* **Nöbet istatistikleri:** nesne, üzerinde tanımlı fiil var [Personelin nöbet bilgilerini içeren bilgilerdir. Örn: ABC Ortaokulu'nda D. F. Öğretmen Ön Bahçede 01/01/2019 Günü Günlük nöbet tutmuştur.]
 
 ## 3. State'lerin Tanımlanması
 * Sisteme Kaydolma (Personel)
