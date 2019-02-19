@@ -1,13 +1,13 @@
 ## 1. Problemin Tanımlanması
  
-**Nöbet planlayıcısı**nın; **kurum**u kaydedebileceği, **personel**leri kaydedebileceği, kurum personelinin **nöbet tut(ulacak)acağı yerleri** belirleyebileceği, **nöbet dilimleri**ni belirleyebileceği, personelin **uygun zaman dilimleri**ni kaydedebileceği, personelin uygun zaman dilimleri ve nöbet yerlerine göre **nöbet dağıtımı** yapar, personelleri davet edebileceği, personelin; sisteme kaydolabileceği, sisteme giriş giriş yapabileceği, nöbet dağıtımlarını görüntüleyebileceği, sistemin personeli nöbet bilgilerine göre uyarabileceği, **staff-roster uygulaması**nı tasarlamak.
+**Nöbet planlayıcısı**nın; **kurum**u kaydedebileceği, **personel**leri kaydedebileceği, kurum personelinin **nöbet tut(ulacak)acağı yerleri** belirleyebileceği, **nöbet dilimleri**ni belirleyebileceği, personelin **uygun zaman dilimleri**ni kaydedebileceği, personelin uygun zaman dilimleri ve nöbet yerlerine göre **nöbet dağıtımı** yapar, personelleri davet edebileceği, personelin; sisteme kaydolabileceği, sisteme giriş yapabileceği, nöbet dağıtımlarını görüntüleyebileceği, sistemin personeli nöbet bilgilerine göre uyarabileceği, **staff-roster uygulaması**nı tasarlamak.
 
 ## 2. Sınıf/Nesne Tanımlanması
 * **Nöbet Planlayıcısı:** nesne, üzerinde tanımlı fiil var [Kurumun nöbet görevini dağıtan yetkili personelidir. _Örn: Okul Müdür Yardımcısı_]
 * **Kurum:** nesne, üzerinde tanımlı fiil var [Nöbet görevlerinin çatısı altında gerçekleştiği yapıdır. _Örn: ABC Ortaokulu_]
 * **Personel:** nesne, üzerinde tanımlı fiil var [Kurumda görevli çalışanlardır. _Örn: D. F. Öğretmen_]
-* **Nöbet tutulacak yerler:** nesne, üzerinde tanımlı fiil var [Kurumda personelin nöbet tuttuğu birimlerdir. _Örn: Ön Bahçe__]
-* **Nöbet dilimleri:** nesne, üzerinde tanımlı fiil var [Kurum personelinin nöbet tuttuğu zaman periyotlarıdır. _Örn: Sabah, Öğleden Sonra, Günlük__]
+* **Nöbet tutulacak yerler:** nesne, üzerinde tanımlı fiil var [Kurumda personelin nöbet tuttuğu birimlerdir. _Örn: Ön Bahçe_]
+* **Nöbet dilimleri:** nesne, üzerinde tanımlı fiil var [Kurum personelinin nöbet tuttuğu zaman periyotlarıdır. _Örn: Sabah, Öğleden Sonra, Günlük_]
 * **Uygun zaman dilimleri:** nesne değil, fiil personel üzerinden tanımlanmış [Personel sınıfının niteliği]
 * **Nöbet dağıtımları:** nesne, üzerinde tanımlı fiil var [Personelin nöbet dağıtımlarını içeren bilgilerdir. _Örn: ABC Ortaokulu'nda D. F. Öğretmen Ön Bahçede 01/01/2019 Günü Günlük nöbet tutmuştur._]
 * **staff-roster:** uygulamanın adı 
